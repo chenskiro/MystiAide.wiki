@@ -1,1 +1,1 @@
-命令助手 wiki
+魔法命令 / MystiAide
